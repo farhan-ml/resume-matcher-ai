@@ -1,0 +1,859 @@
+[
+  {
+    "created_at": "2026-11-02T10:00:00",
+    "job_id": 1,
+    "preferred_skills": [
+      "JavaScript",
+      "Python"
+    ],
+    "required_skills": [
+      "Excel",
+      "SQL"
+    ],
+    "title": "Business Intelligence Analyst"
+  },
+  {
+    "created_at": "2026-07-31T10:00:00",
+    "job_id": 2,
+    "preferred_skills": [
+      "Power BI"
+    ],
+    "required_skills": [
+      "Deep Learning",
+      "Data Analysis",
+      "Excel"
+    ],
+    "title": "Data Analyst"
+  },
+  {
+    "created_at": "2026-11-20T10:00:00",
+    "job_id": 3,
+    "preferred_skills": [
+      "Python",
+      "Machine Learning"
+    ],
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "JavaScript"
+    ],
+    "title": "Business Intelligence Analyst"
+  },
+  {
+    "created_at": "2026-07-22T10:00:00",
+    "job_id": 4,
+    "preferred_skills": [
+      "Machine Learning",
+      "Excel",
+      "Java"
+    ],
+    "required_skills": [
+      "Data Analysis",
+      "SQL"
+    ],
+    "title": "Senior Python Developer"
+  },
+  {
+    "created_at": "2026-06-23T10:00:00",
+    "job_id": 5,
+    "preferred_skills": [
+      "Excel"
+    ],
+    "required_skills": [
+      "Java",
+      "Data Analysis",
+      "Power BI",
+      "Machine Learning"
+    ],
+    "title": "Data Analyst"
+  },
+  {
+    "created_at": "2026-08-08T10:00:00",
+    "job_id": 6,
+    "preferred_skills": [
+      "Machine Learning"
+    ],
+    "required_skills": [
+      "Power BI",
+      "Node.js"
+    ],
+    "title": "Data Analyst"
+  },
+  {
+    "created_at": "2026-06-04T10:00:00",
+    "job_id": 7,
+    "preferred_skills": [
+      "Deep Learning"
+    ],
+    "required_skills": [
+      "Power BI",
+      "Python",
+      "Machine Learning"
+    ],
+    "title": "SQL Developer"
+  },
+  {
+    "created_at": "2026-11-02T10:00:00",
+    "job_id": 8,
+    "preferred_skills": [
+      "Machine Learning",
+      "Data Analysis"
+    ],
+    "required_skills": [
+      "SQL",
+      "JavaScript",
+      "Java",
+      "Excel"
+    ],
+    "title": "Senior Python Developer"
+  },
+  {
+    "created_at": "2026-07-04T10:00:00",
+    "job_id": 9,
+    "preferred_skills": [
+      "Power BI",
+      "Machine Learning"
+    ],
+    "required_skills": [
+      "Excel",
+      "JavaScript",
+      "Data Analysis",
+      "Deep Learning"
+    ],
+    "title": "Data Scientist"
+  },
+  {
+    "created_at": "2026-07-03T10:00:00",
+    "job_id": 10,
+    "preferred_skills": [
+      "JavaScript",
+      "Machine Learning",
+      "Power BI"
+    ],
+    "required_skills": [
+      "Data Analysis",
+      "Excel",
+      "Java"
+    ],
+    "title": "Senior Python Developer"
+  },
+  {
+    "created_at": "2026-08-28T10:00:00",
+    "job_id": 11,
+    "preferred_skills": [
+      "Python",
+      "Machine Learning"
+    ],
+    "required_skills": [
+      "Java",
+      "Data Analysis",
+      "SQL",
+      "Excel"
+    ],
+    "title": "Senior Python Developer"
+  },
+  {
+    "created_at": "2026-07-30T10:00:00",
+    "job_id": 12,
+    "preferred_skills": [
+      "Data Analysis",
+      "SQL"
+    ],
+    "required_skills": [
+      "Power BI",
+      "Node.js",
+      "Java",
+      "Deep Learning"
+    ],
+    "title": "Data Analyst"
+  },
+  {
+    "created_at": "2026-09-12T10:00:00",
+    "job_id": 13,
+    "preferred_skills": [
+      "SQL",
+      "Excel"
+    ],
+    "required_skills": [
+      "Java",
+      "JavaScript",
+      "Node.js",
+      "Machine Learning"
+    ],
+    "title": "Junior Data Engineer"
+  },
+  {
+    "created_at": "2026-08-25T10:00:00",
+    "job_id": 14,
+    "preferred_skills": [
+      "Java"
+    ],
+    "required_skills": [
+      "Python",
+      "Data Analysis",
+      "Node.js",
+      "Machine Learning"
+    ],
+    "title": "AI Engineer"
+  },
+  {
+    "created_at": "2026-11-10T10:00:00",
+    "job_id": 15,
+    "preferred_skills": [
+      "Deep Learning",
+      "JavaScript",
+      "SQL"
+    ],
+    "required_skills": [
+      "Excel",
+      "Power BI",
+      "Node.js",
+      "Machine Learning"
+    ],
+    "title": "Junior Data Engineer"
+  },
+  {
+    "created_at": "2026-10-05T10:00:00",
+    "job_id": 16,
+    "preferred_skills": [
+      "Power BI"
+    ],
+    "required_skills": [
+      "Machine Learning",
+      "Deep Learning"
+    ],
+    "title": "SQL Developer"
+  },
+  {
+    "created_at": "2026-11-02T10:00:00",
+    "job_id": 17,
+    "preferred_skills": [
+      "Data Analysis",
+      "Python",
+      "Node.js"
+    ],
+    "required_skills": [
+      "Java",
+      "Excel",
+      "JavaScript"
+    ],
+    "title": "Junior Data Engineer"
+  },
+  {
+    "created_at": "2026-08-15T10:00:00",
+    "job_id": 18,
+    "preferred_skills": [
+      "Deep Learning",
+      "Excel",
+      "Java"
+    ],
+    "required_skills": [
+      "Data Analysis",
+      "JavaScript",
+      "Python",
+      "Power BI"
+    ],
+    "title": "Data Scientist"
+  },
+  {
+    "created_at": "2026-08-11T10:00:00",
+    "job_id": 19,
+    "preferred_skills": [
+      "Data Analysis",
+      "SQL"
+    ],
+    "required_skills": [
+      "Machine Learning",
+      "Deep Learning",
+      "Python",
+      "Node.js"
+    ],
+    "title": "Senior Python Developer"
+  },
+  {
+    "created_at": "2026-10-27T10:00:00",
+    "job_id": 20,
+    "preferred_skills": [
+      "JavaScript",
+      "SQL",
+      "Power BI"
+    ],
+    "required_skills": [
+      "Machine Learning",
+      "Data Analysis"
+    ],
+    "title": "Senior Python Developer"
+  },
+  {
+    "created_at": "2026-10-19T10:00:00",
+    "job_id": 21,
+    "preferred_skills": [
+      "Power BI",
+      "Node.js",
+      "JavaScript"
+    ],
+    "required_skills": [
+      "Python",
+      "Data Analysis"
+    ],
+    "title": "Machine Learning Engineer"
+  },
+  {
+    "created_at": "2026-08-18T10:00:00",
+    "job_id": 22,
+    "preferred_skills": [
+      "Excel",
+      "Python",
+      "SQL"
+    ],
+    "required_skills": [
+      "Deep Learning",
+      "Node.js",
+      "JavaScript",
+      "Power BI"
+    ],
+    "title": "Business Intelligence Analyst"
+  },
+  {
+    "created_at": "2026-09-10T10:00:00",
+    "job_id": 23,
+    "preferred_skills": [
+      "Excel"
+    ],
+    "required_skills": [
+      "Java",
+      "Node.js",
+      "Machine Learning"
+    ],
+    "title": "Junior Python Developer"
+  },
+  {
+    "created_at": "2026-08-08T10:00:00",
+    "job_id": 24,
+    "preferred_skills": [
+      "Machine Learning",
+      "Data Analysis",
+      "JavaScript"
+    ],
+    "required_skills": [
+      "Power BI",
+      "Excel",
+      "Java",
+      "Deep Learning"
+    ],
+    "title": "Machine Learning Engineer"
+  },
+  {
+    "created_at": "2026-09-09T10:00:00",
+    "job_id": 25,
+    "preferred_skills": [
+      "Excel",
+      "Node.js"
+    ],
+    "required_skills": [
+      "SQL",
+      "Power BI",
+      "Deep Learning",
+      "Data Analysis"
+    ],
+    "title": "Senior Python Developer"
+  },
+  {
+    "created_at": "2026-07-18T10:00:00",
+    "job_id": 26,
+    "preferred_skills": [
+      "Power BI",
+      "JavaScript",
+      "Python"
+    ],
+    "required_skills": [
+      "SQL",
+      "Excel"
+    ],
+    "title": "SQL Developer"
+  },
+  {
+    "created_at": "2026-09-20T10:00:00",
+    "job_id": 27,
+    "preferred_skills": [
+      "Data Analysis",
+      "Java"
+    ],
+    "required_skills": [
+      "Power BI",
+      "Machine Learning"
+    ],
+    "title": "Backend Developer"
+  },
+  {
+    "created_at": "2026-11-20T10:00:00",
+    "job_id": 28,
+    "preferred_skills": [
+      "JavaScript",
+      "Python"
+    ],
+    "required_skills": [
+      "Node.js",
+      "Java",
+      "Excel",
+      "Power BI"
+    ],
+    "title": "Business Intelligence Analyst"
+  },
+  {
+    "created_at": "2026-08-07T10:00:00",
+    "job_id": 29,
+    "preferred_skills": [
+      "Data Analysis"
+    ],
+    "required_skills": [
+      "Excel",
+      "Python",
+      "SQL",
+      "Power BI"
+    ],
+    "title": "Senior Python Developer"
+  },
+  {
+    "created_at": "2026-09-22T10:00:00",
+    "job_id": 30,
+    "preferred_skills": [
+      "Node.js"
+    ],
+    "required_skills": [
+      "Machine Learning",
+      "Java",
+      "Deep Learning"
+    ],
+    "title": "Junior Python Developer"
+  },
+  {
+    "created_at": "2026-08-22T10:00:00",
+    "job_id": 31,
+    "preferred_skills": [
+      "Node.js",
+      "Machine Learning",
+      "Python"
+    ],
+    "required_skills": [
+      "Data Analysis",
+      "Deep Learning",
+      "SQL",
+      "Java"
+    ],
+    "title": "Senior Python Developer"
+  },
+  {
+    "created_at": "2026-10-08T10:00:00",
+    "job_id": 32,
+    "preferred_skills": [
+      "Python"
+    ],
+    "required_skills": [
+      "Machine Learning",
+      "Power BI",
+      "SQL",
+      "Data Analysis"
+    ],
+    "title": "Data Scientist"
+  },
+  {
+    "created_at": "2026-06-06T10:00:00",
+    "job_id": 33,
+    "preferred_skills": [
+      "Node.js",
+      "Python",
+      "JavaScript"
+    ],
+    "required_skills": [
+      "Java",
+      "Machine Learning"
+    ],
+    "title": "AI Engineer"
+  },
+  {
+    "created_at": "2026-08-25T10:00:00",
+    "job_id": 34,
+    "preferred_skills": [
+      "SQL",
+      "Node.js"
+    ],
+    "required_skills": [
+      "Power BI",
+      "Java"
+    ],
+    "title": "Business Intelligence Analyst"
+  },
+  {
+    "created_at": "2026-10-28T10:00:00",
+    "job_id": 35,
+    "preferred_skills": [
+      "Machine Learning",
+      "Power BI"
+    ],
+    "required_skills": [
+      "SQL",
+      "Node.js",
+      "Data Analysis",
+      "Java"
+    ],
+    "title": "Senior Python Developer"
+  },
+  {
+    "created_at": "2026-10-08T10:00:00",
+    "job_id": 36,
+    "preferred_skills": [
+      "Machine Learning",
+      "Deep Learning",
+      "Node.js"
+    ],
+    "required_skills": [
+      "JavaScript",
+      "Python"
+    ],
+    "title": "Data Analyst"
+  },
+  {
+    "created_at": "2026-10-27T10:00:00",
+    "job_id": 37,
+    "preferred_skills": [
+      "Python"
+    ],
+    "required_skills": [
+      "Node.js",
+      "Excel",
+      "Machine Learning"
+    ],
+    "title": "Data Analyst"
+  },
+  {
+    "created_at": "2026-09-22T10:00:00",
+    "job_id": 38,
+    "preferred_skills": [
+      "SQL"
+    ],
+    "required_skills": [
+      "Power BI",
+      "Data Analysis",
+      "Node.js",
+      "Java"
+    ],
+    "title": "Senior Python Developer"
+  },
+  {
+    "created_at": "2026-09-15T10:00:00",
+    "job_id": 39,
+    "preferred_skills": [
+      "Python",
+      "Excel",
+      "Power BI"
+    ],
+    "required_skills": [
+      "JavaScript",
+      "Deep Learning"
+    ],
+    "title": "Senior Python Developer"
+  },
+  {
+    "created_at": "2026-10-01T10:00:00",
+    "job_id": 40,
+    "preferred_skills": [
+      "Java",
+      "Python"
+    ],
+    "required_skills": [
+      "Node.js",
+      "JavaScript",
+      "Machine Learning",
+      "Data Analysis"
+    ],
+    "title": "Machine Learning Engineer"
+  },
+  {
+    "created_at": "2026-11-28T10:00:00",
+    "job_id": 41,
+    "preferred_skills": [
+      "Power BI",
+      "Python",
+      "Node.js"
+    ],
+    "required_skills": [
+      "SQL",
+      "Machine Learning",
+      "Excel"
+    ],
+    "title": "AI Engineer"
+  },
+  {
+    "created_at": "2026-10-18T10:00:00",
+    "job_id": 42,
+    "preferred_skills": [
+      "Data Analysis",
+      "Excel"
+    ],
+    "required_skills": [
+      "Java",
+      "Power BI",
+      "JavaScript"
+    ],
+    "title": "Business Intelligence Analyst"
+  },
+  {
+    "created_at": "2026-10-07T10:00:00",
+    "job_id": 43,
+    "preferred_skills": [
+      "Power BI"
+    ],
+    "required_skills": [
+      "Python",
+      "SQL"
+    ],
+    "title": "AI Engineer"
+  },
+  {
+    "created_at": "2026-06-05T10:00:00",
+    "job_id": 44,
+    "preferred_skills": [
+      "Excel",
+      "Machine Learning"
+    ],
+    "required_skills": [
+      "Power BI",
+      "JavaScript"
+    ],
+    "title": "Junior Python Developer"
+  },
+  {
+    "created_at": "2026-09-13T10:00:00",
+    "job_id": 45,
+    "preferred_skills": [
+      "Java",
+      "Excel",
+      "Python"
+    ],
+    "required_skills": [
+      "JavaScript",
+      "Node.js"
+    ],
+    "title": "Backend Developer"
+  },
+  {
+    "created_at": "2026-06-06T10:00:00",
+    "job_id": 46,
+    "preferred_skills": [
+      "JavaScript",
+      "Python",
+      "Deep Learning"
+    ],
+    "required_skills": [
+      "Machine Learning",
+      "Java",
+      "Data Analysis",
+      "Node.js"
+    ],
+    "title": "Senior Python Developer"
+  },
+  {
+    "created_at": "2026-06-28T10:00:00",
+    "job_id": 47,
+    "preferred_skills": [
+      "SQL",
+      "Data Analysis"
+    ],
+    "required_skills": [
+      "Machine Learning",
+      "Python",
+      "Node.js",
+      "JavaScript"
+    ],
+    "title": "Backend Developer"
+  },
+  {
+    "created_at": "2026-10-27T10:00:00",
+    "job_id": 48,
+    "preferred_skills": [
+      "Python"
+    ],
+    "required_skills": [
+      "Deep Learning",
+      "Java"
+    ],
+    "title": "SQL Developer"
+  },
+  {
+    "created_at": "2026-10-30T10:00:00",
+    "job_id": 49,
+    "preferred_skills": [
+      "Deep Learning",
+      "SQL",
+      "Java"
+    ],
+    "required_skills": [
+      "Excel",
+      "Data Analysis"
+    ],
+    "title": "Junior Python Developer"
+  },
+  {
+    "created_at": "2026-11-15T10:00:00",
+    "job_id": 50,
+    "preferred_skills": [
+      "Deep Learning",
+      "JavaScript"
+    ],
+    "required_skills": [
+      "SQL",
+      "Python",
+      "Data Analysis",
+      "Power BI"
+    ],
+    "title": "Data Scientist"
+  },
+  {
+    "created_at": "2026-07-09T10:00:00",
+    "job_id": 51,
+    "preferred_skills": [
+      "Deep Learning",
+      "Python",
+      "Data Analysis"
+    ],
+    "required_skills": [
+      "Node.js",
+      "SQL",
+      "Excel",
+      "Machine Learning"
+    ],
+    "title": "Data Scientist"
+  },
+  {
+    "created_at": "2026-10-04T10:00:00",
+    "job_id": 52,
+    "preferred_skills": [
+      "JavaScript",
+      "Node.js",
+      "Python"
+    ],
+    "required_skills": [
+      "Java",
+      "Deep Learning",
+      "SQL"
+    ],
+    "title": "Data Analyst"
+  },
+  {
+    "created_at": "2026-08-03T10:00:00",
+    "job_id": 53,
+    "preferred_skills": [
+      "SQL"
+    ],
+    "required_skills": [
+      "Python",
+      "Node.js"
+    ],
+    "title": "Junior Data Engineer"
+  },
+  {
+    "created_at": "2026-10-05T10:00:00",
+    "job_id": 54,
+    "preferred_skills": [
+      "JavaScript",
+      "Excel",
+      "Data Analysis"
+    ],
+    "required_skills": [
+      "Java",
+      "Node.js",
+      "Python"
+    ],
+    "title": "Business Intelligence Analyst"
+  },
+  {
+    "created_at": "2026-08-28T10:00:00",
+    "job_id": 55,
+    "preferred_skills": [
+      "SQL",
+      "Deep Learning"
+    ],
+    "required_skills": [
+      "Power BI",
+      "Data Analysis"
+    ],
+    "title": "Business Intelligence Analyst"
+  },
+  {
+    "created_at": "2026-08-04T10:00:00",
+    "job_id": 56,
+    "preferred_skills": [
+      "SQL",
+      "Excel",
+      "Node.js"
+    ],
+    "required_skills": [
+      "Python",
+      "Java",
+      "Machine Learning",
+      "Power BI"
+    ],
+    "title": "Senior Python Developer"
+  },
+  {
+    "created_at": "2026-10-11T10:00:00",
+    "job_id": 57,
+    "preferred_skills": [
+      "Machine Learning"
+    ],
+    "required_skills": [
+      "Data Analysis",
+      "SQL",
+      "Excel"
+    ],
+    "title": "Data Scientist"
+  },
+  {
+    "created_at": "2026-10-24T10:00:00",
+    "job_id": 58,
+    "preferred_skills": [
+      "Power BI",
+      "SQL",
+      "JavaScript"
+    ],
+    "required_skills": [
+      "Deep Learning",
+      "Machine Learning",
+      "Excel",
+      "Java"
+    ],
+    "title": "Data Scientist"
+  },
+  {
+    "created_at": "2026-09-07T10:00:00",
+    "job_id": 59,
+    "preferred_skills": [
+      "Node.js",
+      "JavaScript",
+      "SQL"
+    ],
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Data Analysis"
+    ],
+    "title": "Junior Python Developer"
+  },
+  {
+    "created_at": "2026-11-16T10:00:00",
+    "job_id": 60,
+    "preferred_skills": [
+      "Java",
+      "Data Analysis",
+      "JavaScript"
+    ],
+    "required_skills": [
+      "Power BI",
+      "Deep Learning",
+      "SQL",
+      "Excel"
+    ],
+    "title": "Junior Python Developer"
+  }
+]
