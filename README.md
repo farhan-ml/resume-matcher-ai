@@ -1,4 +1,4 @@
-
+﻿
 # Smart Resume-to-Job Matching Assistant
 
 An AI/ML engineering project focused on building a reproducible resume-to-job matching system.
@@ -27,21 +27,21 @@ It generates synthetic candidates, job postings, and application outcomes for de
 
 ```text
 resume-matcher-ai/
-├── data/
-│   └── synthetic/
-│       ├── candidates.json
-│       ├── jobs.json
-│       └── applications.json
-├── src/
-│   └── matcher/
-│       ├── __init__.py
-│       └── data_gen.py
-├── tests/
-│   └── test_data_gen.py
-├── .env.example
-├── .gitignore
-├── README.md
-└── requirements.txt
+â”œâ”€â”€ data/
+â”‚   â””â”€â”€ synthetic/
+â”‚       â”œâ”€â”€ candidates.json
+â”‚       â”œâ”€â”€ jobs.json
+â”‚       â””â”€â”€ applications.json
+â”œâ”€â”€ src/
+â”‚   â””â”€â”€ matcher/
+â”‚       â”œâ”€â”€ __init__.py
+â”‚       â””â”€â”€ data_gen.py
+â”œâ”€â”€ tests/
+â”‚   â””â”€â”€ test_data_gen.py
+â”œâ”€â”€ .env.example
+â”œâ”€â”€ .gitignore
+â”œâ”€â”€ README.md
+â””â”€â”€ requirements.txt
 ```
 
 ## Dataset Description
@@ -93,7 +93,7 @@ The `shortlisted` field is binary:
 Clone the repository:
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/farhan-ml/resume-matcher-ai.git
 cd resume-matcher-ai
 ```
 
@@ -164,7 +164,7 @@ This helps ensure consistent synthetic datasets across repeated executions in th
 
 ## Development Status
 
-**Week 1 — Repository Bootstrap and Synthetic Data Generation**
+**Week 1 â€” Repository Bootstrap and Synthetic Data Generation**
 
 - [x] Project structure created.
 - [x] Synthetic candidate generation.
@@ -179,3 +179,4 @@ Further development will introduce skill normalization, feature engineering, and
 ## Disclaimer
 
 All generated candidate, job, and application records are synthetic and intended for development, experimentation, and testing. They do not represent real individuals or actual employment outcomes.
+
