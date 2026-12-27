@@ -1,0 +1,3 @@
+
+# Automated testing
+pytest==9.2.0
